@@ -8,7 +8,7 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 
 ## How to read this list
 
-- Every free-tier limit below was checked against the vendor's official pricing or limits documentation on **2026-12-26** (date stamped per entry). Vendors change quotas; recheck before you commit.
+- Each entry gives the date its limits were checked against the vendor's official pricing or documentation. Quotas can change, so recheck them before you commit.
 - **Hands-on status is explicit.** "Early testing" means a free account was opened but an end-to-end workflow was not finished. "Untested by us" means limits come from official documentation only—no hands-on claim. No ratings, income estimates, or invented volume figures.
 - `†` marks an affiliate link; the single-line disclosure is in small print at the bottom.
 
@@ -57,6 +57,22 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 **Hands-on:** Untested by us — official pricing, license, and docs verified 2026-12-26.
 
 **Links:** [Official pricing](https://n8n.io/pricing/) · [Community features](https://docs.n8n.io/deploy/host-n8n/community-edition-features) · [License](https://docs.n8n.io/sustainable-use-license/)
+
+### Order Check (non-affiliate)
+
+**What it does:** Compares orders and shipments by order number and SKU in the browser. It adds split shipments and flags missing or mismatched quantities.
+
+**Free tier & hard limits (checked 2026-12-27):** Free without an account. One UTF-8 CSV or TSV per side, each up to 5 MB, 25,000 data rows and 150 columns. Use whole units from 0 to 999,999,999.
+
+**Fits / skip:** Useful for a batch of warehouse exports. Skip if you need live store sync or automatic deduplication.
+
+**Workflow note:** Keep order IDs as text to preserve leading zeros. Select **To review**, then **Lines** to trace a mismatch to the source rows.
+
+**Pitfall:** Two identical shipments of two units count as four. Check the packing slips before removing a repeated line.
+
+**Hands-on:** Live use by the tool’s developer with fictional files. With eight units on each side, order `001` was one short and order `1` was one over.
+
+**Links:** [Import limits](https://github.com/Lz020316/order-check#compare-your-own-files) · [40-unit example](https://lz020316.github.io/order-check/#sample)
 
 ## Storefront, Funnels & Email
 

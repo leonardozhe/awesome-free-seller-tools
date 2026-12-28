@@ -8,7 +8,7 @@ Zusammengestellt von [IndieSellerStack](https://indiesellerstack.com). Die Liste
 
 ## So liest du diese Liste
 
-- Jedes Free-Tier-Limit unten wurde am **2026-12-26** gegen die offizielle Preis- oder Limit-Dokumentation des Anbieters geprüft (pro Eintrag datiert). Anbieter ändern Quoten; prüfe vor dem Einstieg erneut.
+- Bei jedem Eintrag steht, wann die Limits anhand der offiziellen Preisliste oder Dokumentation geprüft wurden. Kontingente können sich ändern. Prüfe sie vor dem Einsatz erneut.
 - **Der Praxisstatus ist explizit.** „Early testing“ (Frühtest) bedeutet: Ein kostenloses Konto wurde eröffnet, aber ein End-to-End-Workflow ist noch nicht abgeschlossen. „Untested by us“ (von uns nicht getestet) bedeutet: Die Limits stammen nur aus der offiziellen Dokumentation – keine Behauptung aus eigener Nutzung. Keine Bewertungen, Einkommensschätzungen oder erfundenen Volumen.
 - `†` markiert einen Affiliate-Link; die einzeilige Offenlegung steht als Kleingedrucktes unten.
 
@@ -57,6 +57,22 @@ Zusammengestellt von [IndieSellerStack](https://indiesellerstack.com). Die Liste
 **Praxis:** Untested by us – offizielle Preise, Lizenz und Doku am 2026-12-26 geprüft.
 
 **Links:** [Offizielle Preise](https://n8n.io/pricing/) · [Community-Funktionen](https://docs.n8n.io/deploy/host-n8n/community-edition-features) · [Lizenz](https://docs.n8n.io/sustainable-use-license/)
+
+### Order Check (nicht Affiliate)
+
+**Was es macht:** Vergleicht Bestellungen und Lieferungen im Browser nach Bestellnummer und SKU. Das Tool summiert Teillieferungen und zeigt fehlende Positionen und Mengenabweichungen an.
+
+**Free-Tarif & harte Limits (geprüft 2026-12-27):** Kostenlos ohne Konto. Pro Seite eine UTF-8-Datei (CSV oder TSV) mit maximal 5 MB, 25.000 Datenzeilen und 150 Spalten. Nur ganze Stückzahlen von 0 bis 999.999.999.
+
+**Passt / überspringen:** Geeignet für den Abgleich von Lagerexporten. Überspringen, wenn du eine Live-Anbindung an den Shop oder eine automatische Dublettenprüfung brauchst.
+
+**Workflow-Hinweis:** Bestellnummern als Text importieren, damit führende Nullen erhalten bleiben. Wähle **To review** und dann **Lines**, um die ursprünglichen Zeilen zu finden.
+
+**Fallstrick:** Zwei identische Versandzeilen mit je zwei Stück ergeben vier Stück. Prüfe die Lieferscheine, bevor du eine Zeile löschst.
+
+**Praxis:** Live use durch den Entwickler mit fiktiven Daten. Beide Dateien enthielten je acht Stück. Bei Bestellung `001` fehlte ein Stück, bei Bestellung `1` war es eines zu viel.
+
+**Links:** [Importgrenzen](https://github.com/Lz020316/order-check#compare-your-own-files) · [Beispiel mit 40 Stück](https://lz020316.github.io/order-check/#sample)
 
 ## Storefront, Funnels & E-Mail
 

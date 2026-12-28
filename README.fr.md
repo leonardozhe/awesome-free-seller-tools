@@ -8,7 +8,7 @@ Compilé par [IndieSellerStack](https://indiesellerstack.com). Cette liste se co
 
 ## Comment lire cette liste
 
-- Chaque limite de palier gratuit ci-dessous a été vérifiée le **2026-12-26** sur la documentation officielle de tarifs ou de limites de l’éditeur (date indiquée par entrée). Les éditeurs modifient leurs quotas ; revérifiez avant de vous engager.
+- Chaque fiche indique la date de vérification des limites dans les tarifs ou la documentation de l’éditeur. Les quotas peuvent changer, pensez à les vérifier avant de vous engager.
 - **Le statut pratique est explicite.** « Early testing » (tests précoces) signifie qu’un compte gratuit a été ouvert mais qu’un workflow de bout en bout n’est pas terminé. « Untested by us » (non testé par nous) signifie que les limites viennent uniquement de la documentation officielle — aucune affirmation pratique. Pas de notes, d’estimations de revenus ni de volumes inventés.
 - `†` marque un lien affilié ; la divulgation sur une seule ligne figure en petits caractères en bas.
 
@@ -57,6 +57,22 @@ Compilé par [IndieSellerStack](https://indiesellerstack.com). Cette liste se co
 **Pratique :** Untested by us — tarifs, licence et documentation officiels vérifiés le 2026-12-26.
 
 **Liens :** [Tarifs officiels](https://n8n.io/pricing/) · [Fonctionnalités Community](https://docs.n8n.io/deploy/host-n8n/community-edition-features) · [Licence](https://docs.n8n.io/sustainable-use-license/)
+
+### Order Check (non affilié)
+
+**Ce qu’il fait :** Compare les commandes et les expéditions par numéro de commande et par SKU dans le navigateur. Additionne les envois partiels et signale les lignes manquantes et les écarts de quantité.
+
+**Palier gratuit & limites strictes (vérifié 2026-12-27) :** Gratuit sans compte. Un fichier CSV ou TSV en UTF-8 de chaque côté, limité à 5 Mo, 25 000 lignes de données et 150 colonnes. Quantités entières de 0 à 999 999 999.
+
+**Convient / à éviter :** Utile pour vérifier un lot de commandes. À éviter pour la synchronisation en temps réel ou la suppression automatique des doublons.
+
+**Note de workflow :** Gardez les numéros de commande au format texte pour conserver les zéros initiaux. Sélectionnez **To review**, puis **Lines** pour retrouver les lignes sources.
+
+**Piège :** Deux lignes identiques de deux unités comptent pour quatre. Vérifiez les bons de livraison avant de supprimer une ligne.
+
+**Pratique :** Live use par le développeur de l’outil avec des fichiers fictifs. Malgré un total de huit unités de chaque côté, il manquait une unité à la commande `001` et la commande `1` en avait une de trop.
+
+**Liens :** [Limites d’importation](https://github.com/Lz020316/order-check#compare-your-own-files) · [Exemple de 40 unités](https://lz020316.github.io/order-check/#sample)
 
 ## Vitrine, funnels & e-mail
 
