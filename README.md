@@ -342,6 +342,23 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 
 **Links:** [Bitwarden pricing](https://bitwarden.com/pricing/)
 
+### Etsy Fee Calculator (non-affiliate)
+
+**What it does:** Breaks one Etsy sale down line by line — $0.20 listing fee, 6.5% transaction fee on price plus shipping charged, 3% + $0.25 US payment processing, and the 15%/12% Offsite Ads fee when an ad brought the sale — then shows profit, margin and break-even price. Worked examples: a $100 item with no shipping charged pays $9.95 in standard fees and leaves $90.05; a $10 digital download pays $1.40 and leaves $8.60.
+
+**Free tier & hard limits (checked 2026-12-27):** $0, no sign-up, no published cap on calculations; runs in the browser. US Etsy Payments rates only — rates last checked 2026-12-07 against Etsy's published fee pages. Official site: https://etsy-fee-calculator-six.vercel.app/
+
+**Fits / skip:** Fits a small Etsy seller checking whether a price still works after fees, especially low-priced digital downloads where the fixed $0.45 per sale bites. Skip if you need non-US payment-processing rates, VAT/GST handling, or shop-wide bookkeeping.
+
+**Workflow note:** Enter price, shipping charged, item cost and carrier cost before listing; use the break-even price output as the floor when setting a sale or coupon discount.
+
+**Pitfall:** It models one sale at US rates; it does not know your country's payment-processing rate or regulatory fees, so non-US sellers should treat the processing line as an estimate.
+
+**Hands-on:** Live use — disclosure: I built this tool, and I verified the examples above against the live calculator on 2026-12-27.
+
+**Links:** [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) · [Fees on a $100 item](https://etsy-fee-calculator-six.vercel.app/etsy-fees-on-a-100-dollar-item) · [Fees for digital products](https://etsy-fee-calculator-six.vercel.app/etsy-fees-for-digital-products)
+
+
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request—every entry needs an official source URL, a `checked YYYY-MM-DD` date, exact limits, a concrete workflow note, a pitfall, and an honest hands-on status.
