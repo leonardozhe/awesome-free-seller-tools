@@ -244,6 +244,22 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 
 **Links:** [Free Keyword Generator](https://ahrefs.com/keyword-generator)
 
+### MuseTool (non-affiliate)
+
+**What it does:** 1,093 free online tools that run in the browser. For sellers, its 46 SEO & webmaster tools include a meta tag generator, a robots.txt generator, and an SEO audit checklist for store and landing pages, alongside calculators, converters, image tools, and text tools.
+
+**Free tier & hard limits (checked 2026-12-28):** Free with no signup and no install; the homepage publishes no usage cap or paid tier. Official [MuseTool](https://musetool.online).
+
+**Fits / skip:** Fits quick one-off SEO setup checks and everyday store calculations at zero budget. Skip if you need keyword-volume data, rank tracking, or site crawling — it is a utility toolbox, not an SEO data platform.
+
+**Workflow note:** Draft a product page's title and meta tags with the meta tag generator, check the page against the SEO audit checklist, then paste the result into your store platform.
+
+**Pitfall:** There is no account to save work to, so copy or download each result before closing the tab, and verify generated tags in your store platform before publishing.
+
+**Hands-on:** Tested by the maker — official site verified 2026-12-28.
+
+**Links:** [MuseTool](https://musetool.online)
+
 ## Free Infrastructure & Back-Office
 
 ### Cloudflare — DNS, CDN, SSL, DDoS (non-affiliate)
