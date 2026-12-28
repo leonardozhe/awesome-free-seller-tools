@@ -342,6 +342,22 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 
 **Links:** [Bitwarden pricing](https://bitwarden.com/pricing/)
 
+### Whatnot Fee Calculator (non-affiliate)
+
+**What it does:** Works out what a Whatnot live-auction sale actually nets: category commission by four-week sales tier, payment processing on the buyer total, payout, and the reverse price needed to keep a target amount.
+
+**Free tier & hard limits (checked 2026-12-28):** Fully free, no account, no usage cap; runs in the browser. There is no paid tier. Official [calculator](https://whatnot-fee-calculator-fawn.vercel.app/).
+
+**Fits / skip:** Fits Whatnot sellers setting starting bids or checking a payout before a show. Skip if you sell only on Shopify/WooCommerce — the rates are Whatnot-specific.
+
+**Workflow note:** Pick category and tier, enter price, buyer-paid shipping and tax; or enter the amount you want to keep and read the break-even sale price. Example: a $100 Standard-tier sale with $4.99 buyer-paid shipping nets $88.66, not $92.
+
+**Pitfall:** Processing (2.9% + $0.30) is charged on shipping and tax too, so high shipping quietly raises the fee; promotional rates such as new-seller 0% are not modelled.
+
+**Hands-on:** Built and tested by the submitter — see disclosure in the PR.
+
+**Links:** [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/)
+
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request—every entry needs an official source URL, a `checked YYYY-MM-DD` date, exact limits, a concrete workflow note, a pitfall, and an honest hands-on status.
