@@ -342,6 +342,22 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 
 **Links:** [Bitwarden pricing](https://bitwarden.com/pricing/)
 
+### Stripe Fee Calculator (non-affiliate)
+
+**What it does:** Free browser calculator for what Stripe keeps on a sale and what you receive, plus the reverse amount to charge to net a target after fees. Disclosure: operated by the contributor of this entry; no affiliate or referral links.
+
+**Free tier & hard limits (checked 2026-12-28):** $0, no sign-up, no paid tier and no published usage cap; runs in the browser. It models Stripe's published US standard rates only — domestic card 2.9% + 30c, international card +1.5%, currency conversion +1%, manually entered card +0.5%, ACH Direct Debit 0.8% capped at $5 — checked against Stripe's official [pricing page](https://stripe.com/pricing). Worked example: on a $500 domestic card sale Stripe keeps $14.80 and you receive $485.20; charge $515.24 to net $500.
+
+**Fits / skip:** Fits indie and cross-border sellers pricing a product or invoice who need the payment-processing line in their margin math before setting a price. Skip if your Stripe account is outside the US, on custom/interchange-plus pricing, or if you need Billing, Connect, Terminal or Radar add-ons modeled.
+
+**Workflow note:** Before quoting a price, run the target net through the reverse mode per payment type (domestic card, international + conversion, ACH) and price to the worst case you actually expect, instead of adding 2.9% on top — adding 2.9% to $500 gives $514.50, which nets only $499.28.
+
+**Pitfall:** US standard rates only, and Stripe can change them; the calculator is an estimate, not a quote. Invoicing (0.4%/0.5% per paid invoice) and other add-ons sit on top of the processing fee and are covered in worked pages, not the main form.
+
+**Hands-on:** Live use — operated by the contributor; figures above recomputed from the official rates on 2026-12-28.
+
+**Links:** [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) · [Stripe pricing](https://stripe.com/pricing)
+
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request—every entry needs an official source URL, a `checked YYYY-MM-DD` date, exact limits, a concrete workflow note, a pitfall, and an honest hands-on status.
