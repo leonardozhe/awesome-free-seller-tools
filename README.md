@@ -342,6 +342,22 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 
 **Links:** [Bitwarden pricing](https://bitwarden.com/pricing/)
 
+### TareLedger (non-affiliate)
+
+**What it does:** Browser-local EU packaging EPR weight calculator (DE LUCID 8 material fractions, FR CITEO UVC counts, and missing-weight SKU audit) for Shopify, WooCommerce, and Amazon EU order CSVs—no server upload and no store plugin install required.
+
+**Free tier & hard limits (checked 2027-01-02):** Free local pre-check requires no account or login: upload or test a sample order CSV entirely in the browser to preview DE LUCID 8-fraction weight totals, FR CITEO UVC counts, EU-27 threshold flags, and missing-weight SKUs. Paid tier is an optional one-time $29 buyout (no subscription, 14-day mismatch refund) for full EU EPR export files and the 24-language EU PPWR Annex VIII declaration template pack. Open-source MIT CLI and 97/129/EC datasets are also published on GitHub. Official [tool page](https://tareledger.crisplo.com/free-eu-packaging-check).
+
+**Fits / skip:** Fits indie and cross-border EU sellers on Shopify, WooCommerce, or Amazon EU preparing annual DE LUCID / FR CITEO packaging quantities from exported order CSVs. Skip if you need legal advice or an authorized representative to register or file directly with official LUCID/CITEO portals—TareLedger is a deterministic calculator and formatter only.
+
+**Workflow note:** Export your annual orders CSV from Shopify, WooCommerce, or Amazon EU, drop it into the local browser pre-check (verifiable in DevTools Network tab—zero file upload), fill in missing SKU packaging tare weights, and verify the DE LUCID 8-fraction kg totals before manually entering your figures into the official ZSVR LUCID or CITEO portal.
+
+**Pitfall:** Multi-line Shopify `orders_export.csv` files leave `Shipping Country` blank on line 2+ of multi-item orders—if you aggregate in Excel without forward-filling the order's country, DE/FR packaging totals will undercount. Also remember that a LUCID registration number does not replace a paid dual-system license.
+
+**Hands-on:** Maintained by the contributor (transparent disclosure) — free tier and $29 one-time buyout verified 2027-01-02.
+
+**Links:** [TareLedger Free EU Packaging Check](https://tareledger.crisplo.com/free-eu-packaging-check) · [MIT Open-Source CLI & Datasets](https://github.com/ww1049282751/eu-packaging-epr-toolkit)
+
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request—every entry needs an official source URL, a `checked YYYY-MM-DD` date, exact limits, a concrete workflow note, a pitfall, and an honest hands-on status.
